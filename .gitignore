@@ -1,0 +1,10 @@
+# Binaries
+*.exe
+recycle_mcp_linux_*
+
+# Local & temporary artifacts
+__pycache__/
+*.py[cod]
+.claude/
+temp/
+result*.txt
